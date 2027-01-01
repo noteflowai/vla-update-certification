@@ -1,5 +1,6 @@
-## Recorded analysis environment: for reproduction only
+## Analysis environment
 
-`requirements-analysis.txt` records the environment of the saved results, and its hash is part of the release
-manifest. Some pins have known security advisories. Use it only to reproduce, in an isolated environment,
-never in production.
+Install `requirements-analysis.txt`. Its Pillow moved from 12.3.0 to 13.0.0 after security advisories.
+
+`recorded/analysis-environment.pins` is the byte-for-byte file of the saved results, and its hash stays in the
+release manifest. It is a record, not something to install: it still names the old Pillow.
