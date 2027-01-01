@@ -133,7 +133,7 @@
     "protocols/update-variants-002/test_update_variants.py": "799e7c8bd88bd5ed9d59aa3a9a5caf271006b6c1976ae0df146424cb66bb7d96",
     "protocols/update-variants-002/update_variants.py": "ca442a328551bb8a630b21e5d850f4d1a3ef03485a82f9e9a49cf8bf570b8cba",
     "protocols/update-variants-002/variant-manifest.json": "f49e78f830e8b333b7be6aade75f9761a597e1b4a8a400ed6c37b253d4a046e1",
-    "requirements-analysis.txt": "b1a7d7779deee4b385bfeb5a8c433a1469c2d3587dc0d1407a4d59f7ccbfc3ab",
+    "recorded/analysis-environment.pins": "b1a7d7779deee4b385bfeb5a8c433a1469c2d3587dc0d1407a4d59f7ccbfc3ab",
     "runs/admission-002/PROTOCOL.md": "985114ac69996992be3ae730b5d1fff95077ac7e46ed69eee5719a4e9c0e75c5",
     "runs/admission-002/admission.py": "dd3fa926087e61a6e41cbb3357b6d429ab4298a57723a5efacc00b044485f0da",
     "runs/admission-002/historical-replay.json": "a3f72d16885da30bdb0cb47ff27dfbb8af4f6ee837f20ef88b522a6e06ed666d",
